@@ -26,3 +26,8 @@
 - La revue (ou une preuve equivalente) a ete faite.
 - La fusion dans main est faite sans conflit residuel.
 - Lhistorique et les fichiers sont verifies par un clone de controle.
+
+## Bonnes pratiques complementaires
+- Synchroniser frequemment sa branche avec main pour limiter les divergences.
+- Utiliser un fichier .gitignore pour exclure build, dependances et fichiers sensibles.
+- Taguer les versions majeures livrees (ex: v1.0.0).
